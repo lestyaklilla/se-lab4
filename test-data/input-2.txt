@@ -1,0 +1,2 @@
+# Create no ship
+TORPEDO,SINGLE  # should havve thrown an exception
