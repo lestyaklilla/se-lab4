@@ -1,0 +1,5 @@
+# Create a ship with unstocked torpedo stores
+GT4500,0,0,0,0
+TORPEDO,SINGLE  # should have tried to fire from both stores unsuccessfully
+TORPEDO,SINGLE  # should have tried to fire from both stores unsuccessfully
+TORPEDO,ALL  # should have tried to fire from both stores unsuccessfully
